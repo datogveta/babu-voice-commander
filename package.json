@@ -1,0 +1,50 @@
+{
+  "name": "babu-voice-commander",
+  "version": "1.0.0",
+  "description": "Babu Voice Commander — Multilingual AI Voice Agent for the Silk Road Super App",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "tsx src/test.ts"
+  },
+  "keywords": [
+    "ai-voice-agent",
+    "multilingual",
+    "voice-commander",
+    "azure-ai",
+    "gemini",
+    "speech-to-text",
+    "text-to-speech",
+    "intent-detection",
+    "super-app",
+    "georgian",
+    "silk-road"
+  ],
+  "author": "Alibabu Technologies",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/google": "^1.2.0",
+    "@azure/ai-language-text": "^1.1.0",
+    "microsoft-cognitiveservices-speech-sdk": "^1.40.0",
+    "@azure/identity": "^4.5.0",
+    "@azure/keyvault-secrets": "^4.9.0",
+    "@fastify/cors": "^10.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "ai": "^4.3.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^5.2.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
